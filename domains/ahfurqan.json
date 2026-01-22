@@ -1,9 +1,6 @@
 {
-  "description": "My Portfolio web",
-  "repo": "https://github.com/ahfurqan/ahfurqan.github.io",
   "owner": {
-    "username": "ahfurqan",
-    "email": "afurqan05@gmail.com"
+    "username": "ahfurqan"
   },
   "records": {
     "CNAME": "ahfurqan.github.io"
